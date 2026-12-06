@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gokul J — AI/GenAI Engineer and Python Developer portfolio.">
+  <meta name="theme-color" content="#09090d">
+  <title>Gokul J | AI/GenAI Engineer & Python Developer</title>
+  <style>
+    :root{--bg:#09090d;--panel:#111116;--panel2:#17171e;--red:#ff334f;--red2:#ff6377;--text:#f5f5f7;--muted:#a5a5b1;--line:rgba(255,255,255,.1);--glow:0 0 28px rgba(255,51,79,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(117,12,32,.22),transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,13,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.04em;font-size:1.15rem}.brand span{color:var(--red)}
+    .links{display:flex;gap:25px;align-items:center}.links a{font-size:.9rem;color:var(--muted);transition:.2s}.links a:hover{color:var(--red2)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px;font-size:1.1rem}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:45px;padding:80px 0 95px;position:relative;overflow:hidden}
+    .eyebrow{color:var(--red2);font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+    h1{font-size:clamp(3.2rem,7vw,6.2rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 18px}
+    h1 span{color:var(--red);text-shadow:0 0 35px rgba(255,51,79,.32)}
+    .role{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:650;color:#dedee5;margin-bottom:15px}
+    .intro{max-width:650px;color:var(--muted);font-size:1.04rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;font-weight:750;font-size:.92rem;border:1px solid var(--red);transition:.2s}
+    .btn.primary{background:var(--red);color:white;box-shadow:var(--glow)}.btn.primary:hover{transform:translateY(-3px);background:#e92743}
+    .btn.secondary{color:white;border-color:var(--line);background:rgba(255,255,255,.03)}.btn.secondary:hover{border-color:var(--red);color:var(--red2)}
+    .hero-card{min-height:360px;border:1px solid rgba(255,51,79,.3);border-radius:26px;background:linear-gradient(145deg,rgba(255,51,79,.13),rgba(255,255,255,.025) 45%),var(--panel);box-shadow:0 25px 90px rgba(0,0,0,.35),var(--glow);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:32px;position:relative}
+    .orb{width:190px;height:190px;border-radius:50%;overflow:hidden;border:3px solid rgba(255,99,119,.8);box-shadow:0 0 30px rgba(255,51,79,.45),0 0 70px rgba(255,51,79,.18);background:#17171e}.orb img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}
+    .hero-card h2{font-size:1.4rem;margin:25px 0 2px}.hero-card p{color:var(--muted);margin:0}
+    .chiprow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}.chip{font-size:.75rem;color:#ffc0c9;border:1px solid rgba(255,99,119,.28);background:rgba(255,51,79,.08);padding:5px 10px;border-radius:100px}
+    section{padding:85px 0}.section-head{margin-bottom:35px}.kicker{color:var(--red2);font-size:.75rem;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+    h2.section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0 10px}.section-sub{color:var(--muted);max-width:690px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.card{background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid var(--line);border-radius:16px;padding:25px}
+    .card p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}.fact strong{display:block;color:var(--red2);font-size:1.15rem}.fact span{font-size:.82rem;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill-card h3,.project h3{margin:0 0 13px;font-size:1.04rem}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:6px 10px;border-radius:7px;background:#1b1b23;border:1px solid rgba(255,255,255,.07);color:#d8d8df;font-size:.8rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.25s;position:relative;overflow:hidden}.project:hover{transform:translateY(-5px);border-color:rgba(255,51,79,.5);box-shadow:var(--glow)}
+    .project.featured{grid-column:1/-1;background:linear-gradient(120deg,rgba(255,51,79,.1),transparent 60%),var(--panel)}
+    .project .number{font-size:.75rem;color:var(--red2);letter-spacing:.15em;font-weight:850}.project h3{font-size:1.25rem;margin:8px 0}.project p{color:var(--muted);margin:0 0 16px}.project ul{padding-left:19px;color:var(--muted);margin:12px 0}.project li{margin:5px 0}.project .tags{margin-top:17px}
+    .edu-list,.cert-list{display:grid;gap:12px}.edu-item,.cert-item{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}.edu-item h3{margin:0;font-size:1rem}.edu-item p,.cert-item p{margin:3px 0 0;color:var(--muted);font-size:.9rem}.date{color:var(--red2);font-size:.85rem;white-space:nowrap;font-weight:700}
+    .contact-box{border:1px solid rgba(255,51,79,.28);background:linear-gradient(130deg,rgba(255,51,79,.12),rgba(255,255,255,.02));border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact-box p{color:var(--muted);margin:8px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 75px;gap:30px}.hero-card{min-height:300px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,1120px)}.menu{display:block}.links{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 22px;background:#101015;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:14px}.links.open{display:flex}.hero{min-height:auto;padding-top:55px}h1{font-size:3.5rem}.skills-grid,.projects{grid-template-columns:1fr}.project.featured{grid-column:auto}section{padding:65px 0}.edu-item{flex-direction:column;gap:4px}.contact-box{padding:25px}.facts{grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">GOKUL<span>.</span></a>
+  <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="links" id="links" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div class="reveal">
+      <div class="eyebrow">Welcome to my portfolio</div>
+      <h1>Hi, I'm<br><span>Gokul J.</span></h1>
+      <div class="role">AI/GenAI Engineer <span style="color:var(--red)">|</span> Python Developer</div>
+      <p class="intro">B.Tech Information Technology graduate with hands-on project experience in Python application development and Retrieval-Augmented Generation (RAG) systems. I enjoy building practical solutions and learning new technologies.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore Projects ↗</a>
+        <a class="btn secondary" href="mailto:gokulj223@gmail.com">Contact Me</a>
+        <a class="btn secondary" href="https://github.com/gokulj2232-alt" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <div class="orb"><img src="profile-photo.png" alt="Portrait of Gokul J"></div>
+      <h2>Building with AI & Python</h2>
+      <p>Curious mind. Practical projects. Continuous learning.</p>
+      <div class="chiprow"><span class="chip">Python</span><span class="chip">Generative AI</span><span class="chip">RAG</span><span class="chip">SQL</span></div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">A little about me</div><h2 class="section-title">About Me</h2><p class="section-sub">An IT graduate interested in AI, software development and solving real-world problems through technology.</p></div>
+    <div class="about-grid">
+      <div class="card reveal"><p>I am a 2026 B.Tech Information Technology graduate from ULTRA College of Engineering & Technology, Madurai. I have developed an Enterprise Hybrid RAG application using document processing, semantic and keyword retrieval, reranking, and a web-based interface. I am open to entry-level opportunities across suitable domains and eager to learn, adapt and contribute to a team.</p></div>
+      <div class="facts reveal"><div class="fact"><strong>2026</strong><span>B.Tech IT graduate</span></div><div class="fact"><strong>8.0</strong><span>UG CGPA</span></div><div class="fact"><strong>4</strong><span>Projects listed</span></div><div class="fact"><strong>Madurai</strong><span>Tamil Nadu, India</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">What I work with</div><h2 class="section-title">Technical Skills</h2><p class="section-sub">Technologies and concepts listed in my resume.</p></div>
+    <div class="skills-grid">
+      <div class="card skill-card reveal"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+      <div class="card skill-card reveal"><h3>AI / Generative AI</h3><div class="tags"><span class="tag">Generative AI</span><span class="tag">NLP</span><span class="tag">RAG</span><span class="tag">LLM Concepts</span><span class="tag">Text Embeddings</span><span class="tag">Semantic Search</span></div></div>
+      <div class="card skill-card reveal"><h3>Search & Retrieval</h3><div class="tags"><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Hybrid Retrieval</span><span class="tag">Cross-Encoder Reranking</span><span class="tag">Sentence Transformers</span></div></div>
+      <div class="card skill-card reveal"><h3>Development</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tkinter</span></div></div>
+      <div class="card skill-card reveal"><h3>Databases & Tools</h3><div class="tags"><span class="tag">SQLite</span><span class="tag">Pandas</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></div></div>
+      <div class="card skill-card reveal"><h3>Core Concepts</h3><div class="tags"><span class="tag">OOP</span><span class="tag">Data Structures</span><span class="tag">Algorithms</span><span class="tag">Debugging</span><span class="tag">Problem Solving</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Selected work</div><h2 class="section-title">My Projects</h2><p class="section-sub">A selection of projects and practical work from my resume.</p></div>
+    <div class="projects">
+      <article class="project featured reveal"><div class="number">01 / FEATURED PROJECT</div><h3>AI-Powered Enterprise Hybrid RAG System</h3><p>Built a document-question-answering application using a 50,000-document dataset, combining semantic vector search with keyword retrieval and reranking to identify relevant evidence.</p>
+        <ul><li>Created preprocessing workflows for text cleaning, duplicate removal, chunking, metadata management and indexing.</li><li>Generated 384-dimensional text embeddings and built a FAISS vector index for semantic similarity search.</li><li>Combined FAISS semantic search with BM25 keyword retrieval and cross-encoder reranking.</li><li>Implemented evidence extraction, answerability and grounding validation, conversation memory, document upload and indexing.</li><li>Developed a FastAPI backend and Streamlit interface; containerized the application with Docker.</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Sentence Transformers</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Docker</span></div>
+        <div class="actions"><a class="btn secondary" href="https://github.com/gokulj2232-alt" target="_blank" rel="noopener">View GitHub Profile ↗</a></div>
+      </article>
+      <article class="project reveal"><div class="number">02 / DESKTOP APPLICATION</div><h3>Student Management System</h3><p>Developed a desktop application supporting create, read, update and delete (CRUD) operations.</p><p>Designed SQL queries and database structures, with input validation and error handling.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">Tkinter</span></div></article>
+      <article class="project reveal"><div class="number">03 / WEB DEVELOPMENT</div><h3>E-Commerce Website</h3><p>Built a responsive website with dynamic product listings, navigation, filtering and cart interactions.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></article>
+      <article class="project reveal"><div class="number">04 / DATA ANALYSIS</div><h3>Sales Dashboard</h3><p>Created a dashboard using pivot tables, charts and formulas to present sales trends and performance data.</p><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">Pivot Tables</span><span class="tag">Charts</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">My background</div><h2 class="section-title">Education</h2></div>
+    <div class="edu-list">
+      <div class="edu-item reveal"><div><h3>B.Tech, Information Technology</h3><p>ULTRA College of Engineering & Technology, Madurai</p><p>CGPA: 8.0</p></div><span class="date">2023–2026</span></div>
+      <div class="edu-item reveal"><div><h3>Diploma in Engineering</h3><p>K.L.N. Memorial Polytechnic College, Madurai</p><p>Percentage: 82%</p></div><span class="date">2020–2023</span></div>
+      <div class="edu-item reveal"><div><h3>SSLC</h3><p>M C Higher Secondary School, Madurai</p></div><span class="date">2019–2020</span></div>
+    </div>
+  </div></section>
+
+  <section id="certifications"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Learning & development</div><h2 class="section-title">Certifications & Training</h2></div>
+    <div class="cert-list">
+      <div class="cert-item reveal"><p><strong>Generative AI in Action</strong><br>IBM SkillsBuild</p><span class="date">16 Aug 2025</span></div>
+      <div class="cert-item reveal"><p><strong>Experience Based Project Learning</strong><br>Naan Mudhalvan / TNSDC, conducted by IBM</p><span class="date">08 Oct 2025</span></div>
+      <div class="cert-item reveal"><p><strong>Robotic Process Automation</strong><br>Naan Mudhalvan / TNSDC, conducted by UiPath CSR</p><span class="date">04 Oct 2025</span></div>
+      <div class="cert-item reveal"><p><strong>Cyber Security by Google</strong><br>Naan Mudhalvan / TNSDC, conducted by InGage</p><span class="date">10 Oct 2025</span></div>
+      <div class="cert-item reveal"><p><strong>ServiceNow Administrator</strong><br>Naan Mudhalvan / TNSDC, conducted by SmartBridge</p><span class="date">10 Dec 2025</span></div>
+      <div class="cert-item reveal"><p><strong>Python Developer Certification</strong><br>Udemy</p></div>
+      <div class="cert-item reveal"><p><strong>Data Analytics Master Class</strong><br>Ocean Academy</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact-box reveal"><div><div class="kicker">Let's connect</div><h2 class="section-title">Have an opportunity?</h2><p>I'm open to entry-level career opportunities and would be glad to connect.</p></div>
+      <div class="contact-links"><a class="btn primary" href="mailto:gokulj223@gmail.com">Email Me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/gokulj2003" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/gokulj2232-alt" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <p style="color:var(--muted);font-size:.88rem;margin-top:16px">Madurai, Tamil Nadu, India · +91 9994816594 · gokulj223@gmail.com</p>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Gokul J. All rights reserved.</span><span>Designed with focus, curiosity & code.</span></div></footer>
+<script>
+  const menu=document.getElementById('menu'),links=document.getElementById('links');
+  menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
